@@ -1,28 +1,33 @@
 --!strict
 
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local CollectionService = game:GetService("CollectionService")
-local Components = shared.Components
+local Components = ReplicatedStorage.Shared.Components
 
 local ComponentManager = {}
 ComponentManager.__index = ComponentManager
 
-type ComponentManagerData = {
+export type ComponentManager = typeof(setmetatable({} :: {
     ParlorModel: Model
-}
-
-export type ComponentManager = typeof(setmetatable({} :: ComponentManagerData, ComponentManager))
+}, ComponentManager))
 
 function ComponentManager.new(parlor: Model): ComponentManager
     local self = {}
     self.ParlorModel = parlor
-
     return setmetatable(self, ComponentManager)
 end
 
-function ComponentManager:CreateComponent(compScript: ModuleScript, instance: Instance)
+function ComponentManager.Init(self: ComponentManager)
+    local kitchen: Model = self.ParlorModel:FindFirstChild("Kitchen") :: Model
+    for _, item in ipairs(kitchen:GetDescendants()) do
+        self:CreateAllComponents(item)
+    end
+end
+
+function ComponentManager:CreateComponent(compScript: ModuleScript, instance)
     local req: (ModuleScript) -> any = require
     local module = req(compScript)
-    local newComponent = module.new(self, instance)
+    local newComponent = module.new(instance)
     newComponent:Init()
 end
 

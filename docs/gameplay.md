@@ -33,6 +33,8 @@ When in a multiplayer lobby, Players can run a parlor with their friends, or the
 leave their friend's Parlor, but (likely) not for free. Players can choose who will be the Boss of the Parlor and who are 
 employees. The Parlor can have multiple bosses, but profits are split among them (possible sharing mechanic?).
 
+When a Player joins a lobby, they have the option to 
+
 Games are set in a day. Players can choose when to open/close the Parlor, but the day ends at 12am no matter what. For example,
 the day starts at 8 am, the Player opens at 9 am, then closes at 4pm, and finally ends the day at 5pm. The entire day goes from
 8am to 12am. The whole day goes for 10-20 minutes (TBD) in actual time.
