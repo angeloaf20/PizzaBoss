@@ -39,6 +39,18 @@ Games are set in a day. Players can choose when to open/close the Parlor, but th
 the day starts at 8 am, the Player opens at 9 am, then closes at 4pm, and finally ends the day at 5pm. The entire day goes from
 8am to 12am. The whole day goes for 10-20 minutes (TBD) in actual time.
 
+During the prep time, the Player would ideally be setting up their kitchen. This means making sure there are clean plates and utensils,
+that ingredients are ready to be used, fresh dough is made, ingredients are bought, etc. This is also a good time to order
+anything that is needed. After the Player is ready, they may start the day officially.
+
+The operation time of the parlor is the most important as this is how Players make money. Customers walk around the map and if they're
+interested, they'll step inside and order something. This is why it is crucial for ingredients to be prepared and for 
+utensils and other things should be clean. If there is less time for cooking, then there are longer wait times, and negative 
+consequences for the Player later on. Of course, the player can still make more fresh dough and wash dishes during operation time.
+
+The last stage of the day is post-operation. The Player should be washing dishes, sweeping and mopping the floors, and overall cleaning
+the Parlor for the next day. Orders placed after a certain time will not arrive until the next morning.
+
 ---
 
 ## Rating
@@ -46,6 +58,7 @@ The **Pizza Parlor's** success is determined by its **Rating**. The **Rating** d
 - Atmosphere
 - Popularity
 - Service
+- Quality
 
 ### **Rating** - Atmosphere
 How nice does the Parlor look? Decorations, lighting, etc. Basically visual. Honestly this is a little fuzzy and will need to be workshopped.
@@ -55,6 +68,10 @@ How much do people like the Parlor? The map will have NPCs walking and driving a
 
 ### **Rating** - Service
 How fast were Customers attended to? 
+
+### **Rating** - Quality
+How good are the ingredients used? Was the pizza burnt or not even cooked enough? Ingredient quality and amount of time spent in the oven
+are key indicators of quality. Good quality can also get the Owner extra tip money.
 
 ---
 
@@ -102,4 +119,12 @@ There are essentially the following time limits where attention matters:
 ---
 
 ## Cooking
+There is a lot to manage in this game, but cooking is the most important. 
 
+First, the dough is rolled and flattened into a circle (like most pizzas look like). Next, the sauce is spread
+over the dough. Finally, cheese and other toppings are added. After the raw pizza is done, the Player then places the raw pizza 
+onto the holder and then into the oven.  It is finally taken out, cut, and served. 
+
+As mentioned in the Quality Rating section, ingredient freshness matters. Players can order premade dough and sauces from
+the shop, which will be cheaper for the player, but also in quality for the Customer, resulting in less of a tip and the Quality
+rating not increasing.

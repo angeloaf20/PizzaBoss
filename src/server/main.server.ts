@@ -9,6 +9,9 @@ const SpawnedParlors: Array<Parlor> = [];
 
 const DayEvent = EventsFolder.FindFirstChild("DayEvent") as RemoteEvent;
 
+const timeManager = new TimeManager();
+timeManager.Start();
+
 Players.PlayerAdded.Connect((player: Player) => {
     DayEvent.FireClient(player);
 
